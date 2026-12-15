@@ -30,6 +30,10 @@ Abre `http://localhost:8000` en un navegador con WebGPU.
 
 Si la publicas o la modificas, conserva el crédito a Vib3Coded.
 
+## El prompt
+
+Todo salió de un prompt. Léelo completo en [PROMPT.md](PROMPT.md).
+
 ## Dentro del experimento
 
 ### Un cuerpo hecho de tetraedros
